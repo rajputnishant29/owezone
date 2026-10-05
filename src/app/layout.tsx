@@ -9,14 +9,12 @@ const bricolageGrotesque = Bricolage_Grotesque({
   variable: "--font-heading",
   subsets: ["latin"],
   display: "swap",
-  weight: ["400", "500", "600", "700", "800"],
 });
 
 const plusJakartaSans = Plus_Jakarta_Sans({
   variable: "--font-body",
   subsets: ["latin"],
   display: "swap",
-  weight: ["400", "500", "600", "700", "800"],
 });
 
 export const viewport: Viewport = {
@@ -29,7 +27,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   title: "OweZone — Shared Living, Sorted.",
   description:
-    "Keep expenses, groceries, room balances and everyday roommate stuff together — without the awkward math. The official roommate app launching on Google Play.",
+    "Keep expenses, groceries, room balances and everyday roommate stuff together — without the awkward math. The official roommate app available on Google Play.",
   metadataBase: new URL(siteConfig.url),
   applicationName: "OweZone",
   authors: [{ name: "OweZone Team" }],

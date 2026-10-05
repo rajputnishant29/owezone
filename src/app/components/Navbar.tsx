@@ -4,7 +4,7 @@ import React, { useState, useEffect } from "react";
 import Link from "next/link";
 import Image from "next/image";
 import { siteConfig } from "@/config/siteConfig";
-import { Menu, X, ArrowUpRight } from "lucide-react";
+import { Menu, X } from "lucide-react";
 
 export const Navbar: React.FC = () => {
   const [isOpen, setIsOpen] = useState(false);
@@ -99,7 +99,7 @@ export const Navbar: React.FC = () => {
           {/* Right Action: Get OweZone CTA */}
           <div className="hidden sm:flex items-center gap-3">
             <a
-              href={siteConfig.links.isPlayStoreLive ? siteConfig.links.playStore : siteConfig.links.directApk}
+              href={siteConfig.links.playStore}
               target="_blank"
               rel="noopener noreferrer"
               className="inline-flex items-center gap-2 bg-[#6957E8] text-white px-5 py-2.5 rounded-full text-xs sm:text-sm font-bold shadow-md shadow-[#6957E8]/25 hover:bg-[#5846DC] hover:shadow-lg hover:scale-[1.02] active:scale-[0.98] transition-all"
@@ -174,7 +174,7 @@ export const Navbar: React.FC = () => {
 
             <div className="pt-3 border-t border-[#E8E4DD] space-y-2">
               <a
-                href={siteConfig.links.isPlayStoreLive ? siteConfig.links.playStore : siteConfig.links.directApk}
+                href={siteConfig.links.playStore}
                 target="_blank"
                 rel="noopener noreferrer"
                 onClick={closeMenu}
@@ -184,15 +184,6 @@ export const Navbar: React.FC = () => {
                   <path d="M3.608 1.614C3.266 1.986 3.067 2.585 3.067 3.376V20.624C3.067 21.415 3.266 22.014 3.608 22.386L3.69 22.463L13.14 13.013V12.784L3.69 1.537L3.608 1.614ZM16.29 16.163L13.14 13.013V12.784L16.29 9.634L16.36 9.674L20.089 11.794C21.152 12.398 21.152 13.399 20.089 14.004L16.36 16.123L16.29 16.163ZM16.36 16.123L13.14 12.903L3.608 22.435C4.015 22.868 4.72 22.923 5.535 22.46L16.36 16.123ZM16.36 9.674L5.535 3.337C4.72 2.874 4.015 2.929 3.608 3.362L13.14 12.894L16.36 9.674Z" />
                 </svg>
                 <span>Get OweZone on Google Play</span>
-              </a>
-
-              <a
-                href={siteConfig.links.directApk}
-                onClick={closeMenu}
-                className="w-full flex items-center justify-center gap-1 text-xs font-bold text-[#716D7F] py-2"
-              >
-                <span>Download direct Android APK</span>
-                <ArrowUpRight size={14} />
               </a>
             </div>
           </nav>

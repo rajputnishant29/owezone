@@ -5,18 +5,14 @@ interface GooglePlayBadgeProps {
   size?: "sm" | "md" | "lg";
   variant?: "badge" | "button" | "minimal";
   className?: string;
-  showApkFallback?: boolean;
 }
 
 export const GooglePlayBadge: React.FC<GooglePlayBadgeProps> = ({
   size = "md",
   variant = "badge",
   className = "",
-  showApkFallback = false,
 }) => {
-  const targetUrl = siteConfig.links.isPlayStoreLive
-    ? siteConfig.links.playStore
-    : siteConfig.links.directApk || siteConfig.links.playStore;
+  const targetUrl = siteConfig.links.playStore;
 
   if (variant === "badge") {
     return (
@@ -62,15 +58,6 @@ export const GooglePlayBadge: React.FC<GooglePlayBadgeProps> = ({
             </span>
           </div>
         </a>
-
-        {showApkFallback && (
-          <a
-            href={siteConfig.links.directApk}
-            className="text-xs font-semibold text-[#716D7F] hover:text-[#6957E8] transition-colors py-1 px-3 rounded-lg border border-[#E8E4DD] bg-white hover:border-[#6957E8]"
-          >
-            Direct APK (.apk)
-          </a>
-        )}
       </div>
     );
   }

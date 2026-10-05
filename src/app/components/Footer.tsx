@@ -29,7 +29,7 @@ export const Footer: React.FC = () => {
               Shared living, sorted. Keep expenses, groceries, room balances and everyday roommate stuff together — without the awkward math.
             </p>
             <div className="pt-2">
-              <GooglePlayBadge variant="badge" showApkFallback={true} />
+              <GooglePlayBadge variant="badge" />
             </div>
           </div>
 

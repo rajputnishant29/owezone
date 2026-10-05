@@ -148,7 +148,7 @@ export default function AboutPage() {
           Get OweZone on Android and start living with less awkward math today.
         </p>
         <div className="pt-2 flex justify-center">
-          <GooglePlayBadge variant="badge" showApkFallback={true} />
+          <GooglePlayBadge variant="badge" />
         </div>
       </div>
     </main>

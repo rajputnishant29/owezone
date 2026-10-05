@@ -44,7 +44,7 @@ export default function HomePage() {
 
               {/* CTAs */}
               <div className="pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
-                <GooglePlayBadge variant="badge" showApkFallback={true} />
+                <GooglePlayBadge variant="badge" />
                 <a
                   href="#how-it-works"
                   className="inline-flex items-center justify-center gap-2 px-6 py-3.5 rounded-2xl text-sm font-bold text-[#201B3A] bg-white border border-[#E8E4DD] hover:border-[#6957E8] hover:text-[#6957E8] transition-all shadow-xs"
@@ -746,7 +746,7 @@ export default function HomePage() {
 
           <div className="space-y-4 relative z-10">
             <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-black uppercase tracking-wider bg-[#E9E4FF] text-[#6957E8]">
-              Ready for Google Play Launch
+              Now Live on Google Play
             </span>
 
             <h2 className="text-3xl sm:text-5xl font-extrabold text-[#201B3A] tracking-tight font-display">
@@ -760,7 +760,7 @@ export default function HomePage() {
           </div>
 
           <div className="pt-4 flex flex-col sm:flex-row items-center justify-center gap-4 relative z-10">
-            <GooglePlayBadge variant="badge" showApkFallback={true} />
+            <GooglePlayBadge variant="badge" />
           </div>
 
           <p className="text-xs text-[#716D7F] relative z-10">

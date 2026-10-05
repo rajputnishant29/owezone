@@ -17,7 +17,7 @@ export const siteConfig = {
   // Centralized Play Store & Download Configuration
   links: {
     playStore: "https://play.google.com/store/apps/details?id=com.owezone.app",
-    isPlayStoreLive: false,
+    isPlayStoreLive: true,
     directApk: "/apk/OweZone0.0.2.apk",
     apiBaseUrl: "https://api.owezone.rajputnishant.in",
     contactEmail: "owezone.app@gmail.com",
