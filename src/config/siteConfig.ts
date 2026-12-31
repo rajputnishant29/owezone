@@ -11,7 +11,7 @@ export const siteConfig = {
   tagline: "Shared living, sorted.",
   description:
     "Keep expenses, groceries, room balances and everyday roommate stuff together — without the awkward math. The modern household management app for roommates.",
-  url: "https://owezone.rajputnishant.in",
+  url: "https://owezone.nishantrajput.in",
   ogImage: "/images/illustrations/hero_roommates.png",
 
   // Centralized Play Store & Download Configuration
@@ -19,7 +19,7 @@ export const siteConfig = {
     playStore: "https://play.google.com/store/apps/details?id=com.owezone.app",
     isPlayStoreLive: true,
     directApk: "/apk/OweZone0.0.2.apk",
-    apiBaseUrl: "https://api.owezone.rajputnishant.in",
+    apiBaseUrl: "https://api.owezone.nishantrajput.in",
     contactEmail: "owezone.app@gmail.com",
     supportEmail: "support@owezone.app",
     legalEmail: "nishantrajput7017@gmail.com",

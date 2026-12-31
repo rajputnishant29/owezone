@@ -1,5 +1,5 @@
 [[redirects]]
   from = "https://owezone-web.netlify.app/*"
-  to = "https://owezone.rajputnishant.in/:splat"
+  to = "https://owezone.nishantrajput.in/:splat"
   status = 301
   force = true

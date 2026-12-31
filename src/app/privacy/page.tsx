@@ -314,7 +314,7 @@ export default function PrivacyPolicyPage() {
               className="inline-flex items-center gap-1.5 text-xs font-bold text-[#6957E8] hover:underline bg-[#E9E4FF] px-3 py-1.5 rounded-lg border border-[#DDD6FE]"
             >
               <Trash2 size={14} />
-              <span>https://owezone.rajputnishant.in/delete-account</span>
+              <span>https://owezone.nishantrajput.in/delete-account</span>
             </Link>
           </div>
           <p className="text-sm text-[#716D7F] leading-relaxed">
@@ -463,12 +463,12 @@ export default function PrivacyPolicyPage() {
             <p className="flex items-center gap-2">
               <span className="text-[#716D7F]">OweZone:</span>
               <a
-                href="https://owezone.rajputnishant.in/"
+                href="https://owezone.nishantrajput.in/"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-[#6957E8] font-semibold underline inline-flex items-center gap-1"
               >
-                https://owezone.rajputnishant.in/ <ExternalLink size={12} />
+                https://owezone.nishantrajput.in/ <ExternalLink size={12} />
               </a>
             </p>
             <p className="flex items-center gap-2">
@@ -477,7 +477,7 @@ export default function PrivacyPolicyPage() {
                 href="/delete-account"
                 className="text-[#6957E8] font-semibold underline inline-flex items-center gap-1"
               >
-                https://owezone.rajputnishant.in/delete-account <ExternalLink size={12} />
+                https://owezone.nishantrajput.in/delete-account <ExternalLink size={12} />
               </Link>
             </p>
           </div>
